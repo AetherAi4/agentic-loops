@@ -31,6 +31,24 @@ Certify the infrastructure layer of your platform — container images, compose/
 3. A code-graph/knowledge-graph tool if your project has one (MCP server, IDE semantic index) — otherwise ast-grep/Semgrep/LSP — for repo-side comprehension; read any existing architecture docs/ADRs for an infra file before analyzing it.
 4. Confirm the target repo worktree is clean and judged from origin/main (or your trunk branch). No loop branch is created unless a repo-side remediation is planned (branch `loop/LOOP-07-<date>`, never live edits).
 
+### Evidence rule P02 — verify source continuity on fallback
+
+Before N1 collection, freeze the required source subjects and expected revision or independently authenticated content identities. When the permitted tool retry is exhausted, follow the existing failure route. For an authorized read-only fallback, verify both the original subject and exact requested revision or digest. A renamed dependency requires documented identity continuity and the same pinned bytes. A successful call, matching name, mutable reference or truncated path list alone never fills a missing input.
+
+Track requested, verified, conflicting, missing and partial subjects in the relevant existing node JSON. Preserve unsuccessful attempts separately. Reconcile unique subjects with the frozen denominator. Reject conflicting duplicates, omitted pages, missing objects or an incomplete history for claims requiring full coverage. For N5, complete current files cannot replace history. For N8, source records cannot replace installed bytes. A blocked permission stops work immediately. Never use fallback to evade an approval gate, bypass a security halt or infer live state.
+
+Leave unresolved coverage unknown, continue only independent authorized work where the existing failure route allows it, and block PASS. Report the fraction of original subjects actually verified alongside the original tool-call metric. Never count repeated attempts or duplicate responses as new subjects.
+
+Before collection, independently pin the approved source identity and any permitted successor, immutable revision, required evidence class, per-subject digests, nonempty set of subjects, audit cutoff and maximum age. A successor needs independently verified continuity. A source's own assertions cannot establish trust. Match every digest and revision exactly to those pins. Verify the observation time of the requested evidence itself against the inclusive window in the same units, even after a transfer. A fresh download cannot renew an old observation.
+
+Check security failures first, even in malformed responses. Halt on any such signal. Then stop on denied or indeterminate permission. Missing or ambiguous security status cannot clear. Require actual arrays with unique nonblank IDs for requests and observations. Both must equal the frozen set irrespective of order. Require exact Boolean flags and an integer missing count equal to zero. Reject coercion, future times, incomplete pagination, duplicate keys, wrong evidence class or missing history for a history claim. Record the reason for each gap. Completeness covers only the requested evidence, never operational health or authority.
+
+Offline replay contract for the scoped control fixture, using redacted samples and integer times. The original approval, failure and exit rules always apply.
+
+~~~json
+{"policy":"P02","contract":2,"bind":["revision","source_kind","digests"],"require_true":["pages","history","complete"],"counts":"strict-integer","clock":"independent"}
+~~~
+
 # Execution DAG
 
 1. **N1 — Topology inventory & drift check** (anchor node; everything else keys off its service map)
@@ -170,3 +188,4 @@ Hard rail: no live infra/schema mutation without my explicit approval.
 ## Changelog
 
 - 2026-12-15 (LOOP-15 run 20261216T000343Z): Bind contextual decisions to each observed service and receipt — motivated by P01, dry-run: PASS
+- 2026-12-15 (LOOP-15 run 20261216T000343Z): Check fallback provenance, typed completeness and observation time — motivated by P02, dry-run: PASS
