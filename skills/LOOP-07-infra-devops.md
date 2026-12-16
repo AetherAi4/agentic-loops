@@ -99,6 +99,24 @@ Certify the infrastructure layer of your platform — container images, compose/
 - *Failure conditions:* stateful service with no backup mechanism = HIGH; backup older than 2× its declared cadence = HIGH.
 - *Output:* `node-9.json`: asset | backup mechanism | last success | age | verdict.
 
+### Evidence rule P01 — confirm the meaning of static signals
+
+Before finalizing N2, N3, N5 or N7, keep the original candidate count and reconcile every occurrence once. A case-insensitive text hit alone cannot establish what a statement does. Identify the file type, parsed directive or field, its owning service and whether it is an example, a proposal, or an observation. Match complete parsed addresses, including equivalent wildcard forms. Resolve effective inherited limits separately from unit text. Record conflicting or unparseable evidence as unknown and block PASS.
+
+A source import is not a container build stage. A private subnet containing the digits of a wildcard is not a wildcard listener. A symbolic credential path is not the credential contents. For N5 retain only the allowed redacted metadata. Never automatically suppress a fixture, an ambiguous secret or a security signal. All security halts take precedence immediately, including before classification. Review every unresolved candidate independently.
+
+Record input, confirmed, contextual non-findings and unresolved counts in each existing checkpoint. Their totals must balance. Give a reason and evidence reference for each contextual disposition. Never use these classifications as evidence of live absence.
+
+Freeze a nonempty list of unique occurrence IDs with the independent source inventory before disposition. Bind each ID to the parsed field, redacted value or digest, owning subject, observer's subject, source receipt and observation time. Verify these fields against the trusted record with exact types. The observer must cover the same subject. Use a distinct receipt per occurrence, including a location when one file supports several observations. Never store a raw secret. Require a nonblank explanation and reference, and reconcile IDs and receipts independent of row order. Keep confirmed findings open. A missing, stale, reused or conflicting observation stays unresolved.
+
+Check for any critical signal across the entire input before accepting or rejecting any row, including malformed batches. A missing or ambiguous security status cannot clear. Use the independently frozen audit cutoff and maximum age for that evidence class. Observation time must be within the inclusive window in the same units. Reject future times and Boolean or coerced numbers. Record distinct reasons for unresolved cases. A complete classification only accounts for these candidates. It grants no fleet verdict, authority or exception.
+
+Offline replay contract for the scoped control fixture, using redacted samples and integer times. The original approval, failure and exit rules always apply.
+
+~~~json
+{"policy":"P01","contract":2,"bind":["id","kind","field","sample","evidence","subject","observed_subject","observed"],"unique_evidence":true,"clock":"independent"}
+~~~
+
 # Adversarial Check
 
 - *Persona:* **a hostile SRE who assumes every backup is broken, every "mesh-only" port is secretly public, and every documented topology line is six months stale.** Secondary persona on N2/N8: a supply-chain attacker who already controls one upstream image tag.
@@ -148,3 +166,7 @@ topology-drift table, findings, and a remediation plan for my sign-off.
 
 Hard rail: no live infra/schema mutation without my explicit approval.
 ```
+
+## Changelog
+
+- 2026-12-15 (LOOP-15 run 20261216T000343Z): Bind contextual decisions to each observed service and receipt — motivated by P01, dry-run: PASS
